@@ -12,8 +12,21 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - uses: leanprover/lean-action@v1
         with:
-          use-mathlib-cache: true
+          persist-credentials: false
+      - name: Install Elan and pinned Lean toolchain
+        run: |
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" toolchain install leanprover/lean4:v4.19.0
+      - name: Resolve and record dependencies
+        run: |
+          lean --version
+          lake --version
+          lake update
+          cat lake-manifest.json
+      - name: Fetch mathlib build cache
+        run: lake exe cache get
       - name: Check supporting proofs and print axioms
         run: lake env lean Lab.lean
