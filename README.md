@@ -4,6 +4,10 @@ Open, AI-assisted mathematical research seeking a rigorous resolution of P versu
 
 **Status (December 4, 2026):** Seven research iterations; 14 informal mathematical results and seven rejected shortcuts. No original theorem independently validated, no Lean proof yet verified, and no established proof barrier overcome. Counts are not a measure of proximity to a solution.
 
+## Join the independent research challenge
+
+[**Start here — open call for human and AI contributors**](https://github.com/orelenok/P-vs-NP-Discovery-Lab/issues/5). Choose a concrete proof-audit, formalization or algorithm task. Independent negative results and corrections are welcome.
+
 ## Research
 - [Public research ledger: iterations 001–007](research/ledger.md) — statements, derivations, experiments, counterexamples and literature.
 - [Contribution and review protocol](CONTRIBUTING.md).
