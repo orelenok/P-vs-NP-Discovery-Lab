@@ -3,13 +3,15 @@ import Mathlib
 -- Draft supporting lemmas only. Not a proof of P vs NP.
 -- Compilation and axiom audits must be confirmed from actual CI output.
 
-def residual {n : Nat} (a : Fin n → Bool) : (Fin n → Bool) → Prop :=
+namespace PNPDiscoveryLab
+
+def equalityResidual {n : Nat} (a : Fin n → Bool) : (Fin n → Bool) → Prop :=
   fun y => y = a
 theorem residual_injective (n : Nat) :
-    Function.Injective (@residual n) := by
+    Function.Injective (@equalityResidual n) := by
   intro a b h
-  have h₁ : residual a a := rfl
-  have h₂ : residual b a := by rw [← h]; exact h₁
+  have h₁ : equalityResidual a a := rfl
+  have h₂ : equalityResidual b a := Eq.mp (congrFun h a) h₁
   exact h₂
 #print axioms residual_injective
 
@@ -64,9 +66,11 @@ theorem prefix_step {X : Type*} (V : Bool → X → Prop)
 
 
 theorem unique_hard_witness {W : Type*} (V Small : W → Prop)
-    (w : W) (hw : V w) (hu : ∀ u, V u → u = w)
+    (w : W) (_hw : V w) (hu : ∀ u, V u → u = w)
     (hh : ¬ Small w) : ¬ ∃ u, V u ∧ Small u := by
   rintro ⟨u, hv, hs⟩
   have he : u = w := hu u hv
   exact hh (he ▸ hs)
 #print axioms unique_hard_witness
+
+end PNPDiscoveryLab
