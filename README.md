@@ -14,6 +14,10 @@ Open, AI-assisted mathematical research seeking a rigorous resolution of P versu
 - [Lean source](Lab.lean) — seven elementary declarations verified in [CI](https://github.com/orelenok/P-vs-NP-Discovery-Lab/actions/runs/47584541543), not a formal proof of P versus NP.
 - [Open issues](../../issues) — public discussion and requests for independent verification.
 
+## External collaboration
+
+[Research network and integration status](research/collaboration.md) · [Reciprocal review invitation](https://github.com/orelenok/P-vs-NP-Discovery-Lab/issues/6). External partnerships are not confirmed until accepted.
+
 ## Latest work
 - [Iteration 008: joint-boundary enumeration](research/iterations/008.md) — proof and 600 randomized finite tests.
 - [Adversarial review 001](research/reviews/001.md) — explicit witness-size obstruction and CI recovery.
