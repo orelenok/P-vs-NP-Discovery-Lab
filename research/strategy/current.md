@@ -34,3 +34,6 @@ Initial basis: [integration agenda](../integration.md), [iteration 008](../itera
 After three stagnant completed iterations on a track, reassess; after seven, park by default unless an explicit new bridge justifies continuation. Retain prior work and revival conditions. Immediate correction for false claims, circular assumptions, and material model errors. Weekly strategic review compares the entire portfolio against primary literature and the strongest alternatives. Do not interpret restricted algorithms, finite tests, or counts of lemmas as evidence of a general separation. All resource allocations are advisory and may change with evidence.
 
 This is an initial agenda, not a completed Research Director review. No external integration or theorem validation is implied.
+
+## External action readback — 2026-12-08
+One substantive provisional acknowledgment posted and verified: https://github.com/orelenok/P-vs-NP-Discovery-Lab/issues/6#issuecomment-7528912465. It credits porbach, links L-017/018 and partial AR-004, asks for mixed-block batch-width accounting, and explicitly states full review is outstanding. Next: publish exact independent review, then substantive reviewed reply; do not repeat provisional acknowledgment.
