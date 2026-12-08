@@ -37,3 +37,7 @@ This is an initial agenda, not a completed Research Director review. No external
 
 ## External action readback — 2026-12-08
 One substantive provisional acknowledgment posted and verified: https://github.com/orelenok/P-vs-NP-Discovery-Lab/issues/6#issuecomment-7528912465. It credits porbach, links L-017/018 and partial AR-004, asks for mixed-block batch-width accounting, and explicitly states full review is outstanding. Next: publish exact independent review, then substantive reviewed reply; do not repeat provisional acknowledgment.
+
+
+## Forced review and backlog reconciliation — 2026-12-08
+[AR-005](../reviews/005.md) (commit 6de2070c57c1f8f5157d952aeae24694183b3872) analytically audits L-001–L-018, supports L-017 and conditional L-018, and records 1,050 finite Fourier tests and 194,481 dimension inequalities. [December 6 L-016 recovery](../iterations/009-2026-12-06-recovery.md) preserves the otherwise missing mathematical substance. Earlier reported experiments not replayed; exact historical review 002/003 documents remain unavailable; private board/ledger reconciliation blocked. No formal or external human validation. Reviewed external follow-up: https://github.com/orelenok/P-vs-NP-Discovery-Lab/issues/6#issuecomment-7529047571. Priority 1 now derive actual mixed-block recurrence and batch width constraints or counterexample; reviewer audit that new result; retain original exploration and unrestricted-width bridge. No repetitive review of unchanged L-017 unless new evidence.
