@@ -1,3 +1,22 @@
+# Director corrective decision — 2026-12-08
+
+The three scheduled workflows reported completed but did not deliver their required artifacts. The director recovered [iteration 010](../iterations/010.md) (commit 67f9b3992f815c237740a8c1eb5e678b9e2c7af8) and [partial review 004](../reviews/004.md) (commit 066d50837038ba1756bd1b71eb8c2fd3545b3d09) with verified readback. Review 004 did not review L-017 or L-018. No formal validation or fresh literature audit claimed. Private Space access not available in this corrective session.
+
+Portfolio: A structural SAT 55%, B uniform witness generation/meta-complexity 25%, C autonomous exploration 20%; advisory. This adjusts the December 5 register 60/25/15 to protect original exploration, as proposed December 6–7. No new unrestricted P vs NP result. Preserve anti-stagnation rules; don't count failed delivery as completed science.
+
+## Ranked actions and acceptance gates
+1. Reviewer: retrieve pinned L-017 (009 blob 64d902b8c054be995d042364160f4647b0e0c3c9) and L-018 (010 blob 106f7d151396f6b326c124e82080abd7350eff81); independently derive or refute exact identities/inequalities, check bit costs and prior art, publish verdict with readback. Do this before broad surveys; no stale review as current coverage.
+2. Lead: derive mixed-block recurrence and batch width inequalities s+p+q, s+q+r, s+p+r <= w, or counterexample. Compare against brute force on small arbitrary triples; record exact tests. If no progress after three completed iterations change test; after seven park absent bridge. Keep width-recognition separate.
+3. Director: track contributor response in #6; post reviewed follow-up only when exact review exists. If missing, send one substantive provisional acknowledgment, not repeated status messages. Confirm comment readback.
+4. Track A bridge (INT-001/002): compare supplied decomposition with unrestricted CircuitSAT, demand polynomial construction and O(log L) width or precise obstruction. Track B (INT-003/004): test explicit uniform witness generation with honest resource bounds; AR-001 excludes individual explicit polynomial-length witness superpolynomial bit-selection circuit claim. Alternative algorithm-to-circuit-lower-bound route: Williams ACC https://arxiv.org/abs/1007.2829 is restricted, needs relevant circuit-class closure and exact SAT savings; test a stated transfer hypothesis rather than assuming general separation. Track C: independent falsifiable conjecture and bounded milestone.
+5. Delivery: write public artifacts early, read back before sponsor report; if private write unavailable do not block public delivery. Report missing artifacts and exact failure, not mere completion status. No duplicate outreach or automatic merges. Preserve scientific and reviewer independence.
+
+Parked: universal fixed-exponent witness compression, individual explicit witness circuit-size lower bound, generic Fourier sparsity as unrestricted solution; revive only with a distinct justified model or bridge. Stagnation counts unknown pending reconciliation. No fresh comprehensive horizon review claimed.
+
+Open external action: [porbach](https://github.com/orelenok/P-vs-NP-Discovery-Lab/issues/6#issuecomment-7453626240), L-015 correction and transform/matrix proposal; L-017/018 provisional, AR-004 partial only; director owns reviewed reply; exact independent review outstanding. Existing integrations and outreach safeguards remain in force.
+
+## Previous initial register (preserved)
+
 # Current research direction — initial steering register, 2026-12-05
 
 This register supplies strategic guidance, not mathematical proof. The Research Director will maintain it alongside immutable dated decisions. The lead and reviewer retain responsibility for substantive research and independent criticism.
