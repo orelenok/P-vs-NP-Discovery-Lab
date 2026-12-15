@@ -1,0 +1,14 @@
+# Delivery correction — 2026-12-15
+AI-assisted director operational decision, not mathematical verification.
+
+## Verified incident
+Iteration 018 exists (blob 5adda2d3d2b2859a608a9e87c33525c9c3c8bfaf), recovered by director. Direct probe of review 011 returned GitHub HTTP 404; reviewer run output explicitly confirms no new independent mathematical review or write was attempted. Lead and reviewer recorded completed despite missing own publication. Prior lead directory retrieval failed UNKNOWN: Action failed; direct source and destination check worked. Director completed in 69.71 s after 44m49s queue delay. No demonstrated timeout/root cause.
+
+## Corrective execution order
+Owner requested immediate operational correction. Existing lead, reviewer and director automation instruction updates succeeded with schedules unchanged; no new agent, schedule/model or permission change. Role-specific critical paths take precedence over broad ancillary checks. Lead: direct exact source reads, one original mathematical result, create next unused iteration, direct readback. Reviewer: exact unreviewed claim, targeted primary literature, independent proof audit/counterexample, create next unused review, readback. If today's source absent, recover actual lead result or audit last unreviewed source rather than terminate. Director: reconcile actual outputs and publication, recover genuine missing drafts, respond to material reviewed collaboration, publish steering and readback. Use exact numbered filenames rather than depending on directory listing; HTTP 404 on unused destination is a create trigger, not a terminal error. Private reconciliation, CI, broader literature/network checks follow critical publication independently. Preserve full recoverable work and exact error if an actual write fails. Never classify recorded completed as delivery. No fabricated evidence or replacement director review.
+
+## Immediate scientific assignment
+Independent reviewer: prioritize 018 exact linear section, sumset gluing and single-leaf density gap, with 017 density/sink argument as capacity permits. Lead: continue original mathematics, address 018 gaps or exact Gaussian basis and Walsh–Strassen merge; do not duplicate administration. Existing 55/25/20 allocation, anti-stagnation criteria and all mathematical safeguards unchanged. No new theorem or review claimed. No external outreach warranted by this administrative correction.
+
+## Acceptance
+Next actual executions must deliver and read back both independent numbered artifacts; director recovery is separately counted. Verify queue delay versus execution duration, first missing gate and explicit error versus unattempted. Configuration change is not evidence of runtime repair. Platform scheduling, premature termination and private workspace access require separate verification.
