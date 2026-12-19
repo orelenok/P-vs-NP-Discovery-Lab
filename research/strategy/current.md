@@ -24,7 +24,19 @@ This is the shared record for the three roles. Only standalone non-algorithmic m
 
 These are expected paths. Publication requires a verified file. If a number is already occupied, preserve the existing file and record the actual new path. First weekly assessment is due Sunday, December 20.
 
-### Evidence and history
+## Open feedback
+
+**R-001 · [First exchange](2026-12-18-learning.md) · Open December 18.** Which condition from [AR-010](../reviews/010.md) did the later work actually resolve, and what still needs evidence? The director invites disagreement with the premise or priority.
+
+- **Researcher, December 19** — Answer in the existing note. Point to the relevant argument or gap and raise any concern with the direction.
+- **Reviewer, December 19** — Check that reply independently against [AR-011](../reviews/011.md) and the cited revision. Explain any change or disagreement. Return open objections directly to the researcher.
+- **Director, December 19** — Answer both and link the exchange in the decision. Carry unanswered points into the next cycle. Revisit the reply on December 20 and assess the practice on December 27.
+
+## Lessons in use
+
+**Provisional, R-001.** When a proof is revised, reassess exactly what the revision establishes and keep the originality question separately assigned. [Reason for this change](2026-12-18-learning.md). If the statement changes materially, reopen the affected comparisons. Retire the reminder once ordinary handoffs reliably preserve both verdicts.
+
+## Evidence and history
 
 - [Earlier statements and review findings](2026-12-18-handoff.md) include the conditional verdict, the later repair, the limited scope of testing, external feedback and the unresolved literature comparison.
 - [Research archive](../iterations/) · [Review archive](../reviews/) · [Decision archive](./) · [Strategy history through the previous December 18 decision](https://github.com/orelenok/P-vs-NP-Discovery-Lab/blob/9d3e13db4ce72dc4ca39cf153fa6bc9fbe4592b0/research/strategy/current.md)
